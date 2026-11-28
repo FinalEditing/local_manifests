@@ -4,15 +4,15 @@
           fetch="https://github.com/FinalEditing" />
 
   <!-- ====================================================================== -->
-  <!-- Core ROM & AOSP/LineageOS Overrides (with atomic per-feature commits)  -->
+  <!-- Core ROM & AOSP/LineageOS Overrides (Snapshot: 2026-11-28)             -->
   <!-- ====================================================================== -->
 
   <!-- RW EXT4 Dynamic Partitions -->
   <remove-project name="LineageOS/android_bootable_deprecated-ota" />
-  <project path="bootable/deprecated-ota" name="android_bootable_deprecated-ota" remote="finalediting" revision="lineage-24.0" />
+  <project path="bootable/deprecated-ota" name="android_bootable_deprecated-ota" remote="finalediting" revision="lineage-24.0-2026-11-28" />
 
   <remove-project name="android_build" />
-  <project path="build/make" name="android_build" remote="finalediting" revision="seventeen" groups="pdk,sysui-studio">
+  <project path="build/make" name="android_build" remote="finalediting" revision="seventeen-2026-11-28" groups="pdk,sysui-studio">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -22,68 +22,65 @@
   </project>
 
   <remove-project name="system_fs_fs_mgr" />
-  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="finalediting" revision="cnb" groups="pdk" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="finalediting" revision="cnb-2026-11-28" groups="pdk" />
 
   <!-- Framework & SDK -->
   <remove-project name="android_frameworks_base-new" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="finalediting" revision="seventeen" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="finalediting" revision="seventeen-2026-11-28" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <remove-project name="android_lineage-sdk" />
-  <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen" />
+  <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <!-- Hardware Interfaces -->
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
-  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0" />
+  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0-2026-11-28" />
 
   <!-- Packages / Apps -->
   <remove-project name="LineageOS/android_packages_apps_Dialer" />
-  <project path="packages/apps/Dialer" name="android_packages_apps_Dialer" remote="finalediting" revision="17" groups="pdk-fs" />
+  <project path="packages/apps/Dialer" name="android_packages_apps_Dialer" remote="finalediting" revision="17-2026-11-28" groups="pdk-fs" />
 
   <remove-project name="android_packages_apps_FaceUnlock" />
-  <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_packages_apps_GameSpace" />
-  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_packages_apps_LMOFreeform" />
-  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_packages_apps_LineageParts" />
-  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_packages_apps_Sandbox" />
-  <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="finalediting" revision="seventeen" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="finalediting" revision="seventeen-2026-11-28" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
 
   <!-- Vendor Overlays & GMS -->
   <remove-project name="android_vendor_gms" />
-  <project path="vendor/gms" name="android_vendor_gms" remote="finalediting" revision="seventeen" clone-depth="1" />
+  <project path="vendor/gms" name="android_vendor_gms" remote="finalediting" revision="seventeen-2026-11-28" clone-depth="1" />
 
   <remove-project name="android_vendor_lineage" />
-  <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen" />
+  <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_vendor_pixel-style" />
-  <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="finalediting" revision="seventeen" />
+  <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <remove-project name="android_vendor_rising" />
-  <project path="vendor/rising" name="android_vendor_rising" remote="finalediting" revision="seventeen" />
+  <project path="vendor/rising" name="android_vendor_rising" remote="finalediting" revision="seventeen-2026-11-28" />
 
   <!-- ====================================================================== -->
-  <!-- Xiaomi Miatoll (SM6250) Device, Vendor, Kernel, Camera & Hardware      -->
+  <!-- Xiaomi Miatoll (SM6250) Device, Vendor, Kernel, KazeSU & Hardware      -->
   <!-- ====================================================================== -->
 
-  <project path="device/xiaomi/miatoll" name="device_xiaomi_miatoll" remote="finalediting" revision="17" />
-  <project path="vendor/xiaomi/miatoll" name="vendor_xiaomi_miatoll" remote="finalediting" revision="17" clone-depth="1" />
-  <project path="kernel/xiaomi/sm6250" name="kernel_xiaomi_sm6250" remote="finalediting" revision="bakasu" clone-depth="1" />
+  <project path="device/xiaomi/miatoll" name="device_xiaomi_miatoll" remote="finalediting" revision="17-2026-11-28" />
+  <project path="vendor/xiaomi/miatoll" name="vendor_xiaomi_miatoll" remote="finalediting" revision="17-2026-11-28" clone-depth="1" />
+  <project path="kernel/xiaomi/sm6250" name="kernel_xiaomi_sm6250" remote="finalediting" revision="OLD-OriginSU-2026-11-28" clone-depth="1" />
+  <project path="kernel/xiaomi/sm6250/KernelSU" name="KazeSU" remote="finalediting" revision="main-2026-11-28" />
 
-  <!-- Leica MIUI Camera, MiuiExtraPhoto, MIUIGallery, MIUIGalleryEditor, MiuiScanner -->
-  <project path="device/xiaomi/miuicamera-miatoll" name="android_device_xiaomi_miuicamera-miatoll" remote="finalediting" revision="17" />
-  <project path="vendor/xiaomi/miuicamera-miatoll" name="android_vendor_xiaomi_miuicamera-miatoll" remote="finalediting" revision="17" clone-depth="1" />
-
-  <!-- Audio (Hybrid 32+64-bit Ghosuto Dolby Atmos) & Hardware Support -->
-  <project path="hardware/dolby" name="hardware_dolby" remote="finalediting" revision="16" />
-  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="finalediting" revision="lineage-24.0" />
-  <project path="hardware/sony/timekeep" name="android_hardware_sony_timekeep" remote="finalediting" revision="lineage-24.0" />
+  <!-- Audio (Dolby Atmos v1.3) & Hardware Support -->
+  <project path="vendor/dolby" name="vendor_dolby" remote="finalediting" revision="v1.3-2026-11-28" clone-depth="1" />
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="finalediting" revision="lineage-24.0-2026-11-28" />
+  <project path="hardware/sony/timekeep" name="android_hardware_sony_timekeep" remote="finalediting" revision="lineage-24.0-2026-11-28" />
 </manifest>
