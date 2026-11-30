@@ -1,14 +1,14 @@
-# FinalEditing — RisingOS 9 (Android 17) Local Manifests (`2026-11-30`)
+# FinalEditing — RisingOS 9 (Android 17) Local Manifests
 
-Complete, reproducible local manifest and reference repository for **Xiaomi Miatoll (SM6250 / Snapdragon 720G)** built on **RisingOS-Revived 9 (Android 17)** — dated snapshot **`2026-11-30`**.
+Complete, reproducible local manifest and reference repository for **Xiaomi Miatoll (SM6250 / Snapdragon 720G)** built on **RisingOS-Revived 9 (Android 17)**.
 
-All **104 custom atomic commits** across **26 modified repositories** (plus 5 synced Material 3 `DolbyDaxUI` commits on [`vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30), the clean [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0-2026-11-30) mirror, **28 manifest repositories total**, and synced kernel mirrors [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30) & [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30)) are published on dedicated dated branches (`*-2026-11-30`) while preserving all earlier branches (`2026-11-27` and `*-2026-11-28`) intact.
+All **105 custom atomic commits** across **26 modified repositories** (plus 5 synced Material 3 `DolbyDaxUI` commits on [`vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3) and the clean [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0) mirror — **28 manifest repositories total**) are consolidated directly onto each repository's single canonical Android 17 branch under [`FinalEditing`](https://github.com/FinalEditing).
 
 See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository commit index and direct links.
 
 ---
 
-## Key Features Included (`2026-11-30`)
+## Key Features Included
 
 1. **Dynamic Island Split Secondary Bubble & Comprehensive Customizations (`frameworks/base`, `packages/apps/Personalizations`, `packages/apps/VendorSupport`)**
    - Split multi-event secondary bubble (`SplitIslandStateMachine`, `SecondaryIslandCircle`) supporting Default and ColorOS styles, Elastic Detach / Scale & Pop / Slide & Fade animations, perimeter progress ring, multi-event badge, symmetric 5-bar waveform, and tap / long-press / swipe gestures.
@@ -25,13 +25,14 @@ See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository c
    - **Vendor-Probed Display Resolution Switcher** (`qHD+` to `QHD+`, 15s auto-revert safety watchdog, QS tile).
    - **Expressive Clear Speaker** (dual 5s lower + upper speaker acoustic cleaner, QS tile, wired/USB headset guard).
 
-4. **Prebuilt 32-bit Audio HAL, Material 3 DolbyDaxUI v1.3, DeviceAsWebcam, Thermal & GMS Defaults (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`, `vendor/dolby`)**
+4. **System-Wide Rounded UI Overlays, Prebuilt 32-bit Audio HAL, Material 3 DolbyDaxUI v1.3, DeviceAsWebcam, Thermal & GMS Defaults (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`, `vendor/dolby`)**
+   - Product-level static RRO overlays (`MiatollRoundedFrameworks`, `MiatollRoundedSystemUI`, `MiatollRoundedSettings`, `MiatollRoundedLauncher`, `MiatollRoundedNexusLauncher`, `MiatollRoundedLawnchair`) plus missing `SM6250Frameworks` display rounded-corner defaults for smooth, non-sharp corners across Framework dialogs/popups/buttons, SystemUI/WM Shell, Settings/Personalizations, and all bundled launchers.
    - 32-bit prebuilt `audio.primary.atoll` HAL with `fakelogprint` shim, updated `mixer_paths_wcd937x.xml`, 24-bit profiles, and `vendor/dolby` v1.3 (`4063df04b0`) with Material 3 borderless cards, audio-route profile switching, bidirectional BT Spatial Audio sync, 3 EQ styles, and dB toggle.
    - `DeviceAsWebcam` UVC support (`DeviceAsWebcamMiatoll`), relaxed normal/camera thermal-engine setpoints, LTE+ 0 kHz threshold, and `WITH_GMS := true` default.
 
 5. **KazeSU v1.0.1+ Kernel, Native 4.14 ARM64 KPM Runtime, SUSFS v2.4.0, KazeZygisk & Hideapps SU (`kernel/xiaomi/sm6250`, `KazeSU`, `KazeZygisk`)**
    - Linux `4.14.357` source-built kernel (`clang-r547379`) with in-kernel **ARM64 KPM (`0.14.0` / `CONFIG_KPM=y`)**, **SUSFS v2.4.0**, **Hideapps SU**, **NoMount/KazeMount**, **True Stock SELinux Snapshot + `adbroot` sanitization**, `init.rc` ARM64 PAN/UAO fix, `ptrace_message` Zygisk fix, and portable `kazesu-4.14-complete` patch suite.
-   - Synchronized identically across [`kernel_xiaomi_sm6250`](https://github.com/FinalEditing/kernel_xiaomi_sm6250/tree/kazesu-2026-11-30), [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30), and [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30).
+   - Consolidated on [`FinalEditing/kernel_xiaomi_sm6250`](https://github.com/FinalEditing/kernel_xiaomi_sm6250/tree/kazesu) (`kazesu`), [`FinalEditing/KazeSU`](https://github.com/FinalEditing/KazeSU/tree/main) (`main`), and [`FinalEditing/KazeZygisk`](https://github.com/FinalEditing/KazeZygisk/tree/main) (`main`).
 
 6. **OmniJaws AQI, Quick Tap (`ColumbusService`), SystemUIClocks & Screen Lock Summary (`frameworks/base`, `lineage-sdk`, `packages/apps/Settings`, `packages/apps/SystemUIClocks`)**
    - Added `OmniJawsClient` AQI/PM2.5/PM10 projections, Quick Tap broadcast/keys/WM hooks, `LMOClockCatalog` `R` import fix, and Knock Code summary identification.
@@ -43,16 +44,16 @@ See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository c
 
 ---
 
-## Quick Sync & Build Guide (`2026-11-30` Snapshot)
+## Quick Sync & Build Guide
 
 ### 1. Initialize RisingOS-Revived (Android 17)
 ```bash
 repo init -u https://github.com/RisingOS-Revived/android -b seventeen --git-lfs
 ```
 
-### 2. Clone this Dated Local Manifest Branch
+### 2. Clone the Unified Local Manifest
 ```bash
-git clone -b seventeen-2026-11-30 https://github.com/FinalEditing/local_manifests.git .repo/local_manifests
+git clone -b seventeen https://github.com/FinalEditing/local_manifests.git .repo/local_manifests
 ```
 
 ### 3. Sync All Repositories
