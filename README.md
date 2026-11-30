@@ -1,39 +1,49 @@
-# FinalEditing — RisingOS 9 (Android 17) Local Manifests (`2026-11-28`)
+# FinalEditing — RisingOS 9 (Android 17) Local Manifests (`2026-11-30`)
 
-Complete, reproducible local manifest and reference repository for **Xiaomi Miatoll (SM6250 / Snapdragon 720G)** built on **RisingOS-Revived 9 (Android 17)** — dated snapshot **`2026-11-28`**.
+Complete, reproducible local manifest and reference repository for **Xiaomi Miatoll (SM6250 / Snapdragon 720G)** built on **RisingOS-Revived 9 (Android 17)** — dated snapshot **`2026-11-30`**.
 
-All **70 atomic commits** across **22 modified repositories** (plus **2 clean upstream mirrors**) are published on dedicated dated branches (`*-2026-11-28`) so prior branches remain fully preserved.
+All **103 atomic commits** across **26 modified repositories** (plus **2 clean upstream mirrors**, **28 manifest repositories total**, and synced kernel mirrors [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30) & [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30)) are published on dedicated dated branches (`*-2026-11-30`) while preserving all earlier branches (`2026-11-27` and `*-2026-11-28`) intact.
 
-See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository table and direct commit links.
-
----
-
-## Key Features Included (`2026-11-28`)
-
-1. **AndroidOne-Experience Miatoll Base + RisingOS 9 Bringup (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`)**
-   - Clean `lineage_miatoll` bringup with source-built kernel (`kernel/xiaomi/sm6250`), synced `VENDOR_SECURITY_PATCH`, `CameraProviderExtension` torch control, `fakelogprint` shim, FaceDetectpp/libfacedet blob fixups, and complete RisingOS 9 / LineageOS 24 overlays.
-2. **RW-Capable EXT4 Dynamic Partitions (`device/xiaomi/miatoll`, `build/make`, `bootable/deprecated-ota`, `system/fs/fs_mgr`)**
-   - Full read-write EXT4 dynamic partitions (`BOARD_EXT4_SHARE_DUP_BLOCKS=false`, non-readonly super image & dm-linear flags, AVB flags dropped in `fstab.qcom` & `fstab.recovery`).
-3. **KazeSU v1.0.1 + SUSFS v2.4.0 + Hideapps SU Stealth Suite (`kernel/xiaomi/sm6250`, `kernel/xiaomi/sm6250/KernelSU`)**
-   - Linux 4.14 (SM6250) manual-hook KazeSU v1.0.1+ upgrade with full SUSFS v2.4.0, Cambyses v0.7.2 WALT scheduler, kcompressd v0.5, zram slot unlock optimization, and hardware Bypass Charging (`BYPASS_VOTER`).
-   - Full **Hideapps SU** per-UID stealth architecture across kernel (`hideapps.c`/`hideapps.h`, procfs pid/cmdline/mounts, SUSFS, 4.14 SELinux avc/hooks/selinuxfs), `ksud` CLI/IPC, and KazeSU Manager UI (Material 3 & Miuix, JNI bridge, ViewModel, EN/AR strings, unit tests).
-4. **Hardware Bypass Charging Shield, QS Tile & Live Battery Telemetry (`lineage-sdk`, `frameworks/base`, `packages/apps/Settings`, `device/xiaomi/miatoll`)**
-   - Live `lineage_bypass_charging_active` state published from `ChargingControlController` to SystemUI & Settings.
-   - Battery icon **Shield badge** in status bar / unified battery composable, dedicated lockscreen indication, and **Bypass Charging** Quick Settings tile (EN/AR).
-   - Expanded **Battery Information** with 1s live hardware telemetry (`VPH_PWR`, direct system load, BMS ETA, USB-PD contract, Type-C port/moisture, thermal throttling & IC health, JEITA/step/FFC protections, authenticity/aging, raw SOC, nominal ESR).
-5. **Flash Notification Customization (`frameworks/base`, `packages/apps/Settings`)**
-   - Universal Flash Notification Customization under Notifications and Flash Notifications: pulse count, speed presets, frequency (pulses/sec), custom on/off durations (ms), torch strength, call & alarm flash speed, live previews, exact custom values dialog, reset action, EN/AR localization, and unit/Robolectric tests.
-6. **Integrated MiuiCamera Suite (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`)**
-   - Unified `MiuiCamera`, `MIUIGallery`, `MIUIGalleryEditor`, `MiuiScanner`, `MiuiExtraPhoto`, `miui-gson`/`miui-stat` shared libs, private native libraries, updated JNI blobs + `libSNPE.so` public library, complete privapp/default-permissions/hiddenapi/sysconfig XMLs, and Android 17 SEPolicy.
-7. **XiaomiParts Dynamic KCAL Display Color Calibration (`device/xiaomi/miatoll`)**
-   - Material 3 Expressive KCAL calibration app, presets, live preview, Quick Settings tile, boot restoration, EN/AR strings, ueventd & `sysfs_kcal` SEPolicy.
-8. **Multi-Biometrics: Up to 25 Fingerprints & 20 Face Templates (`hardware/xiaomi`, `hardware/lineage/interfaces`, `frameworks/base`, `packages/apps/FaceUnlock`, `packages/apps/Settings`)**
-   - Plus `DSPVolumeSynchronizer` in `hardware/xiaomi`.
-9. **Dolby Atmos v1.3 (`vendor/dolby`), Ghosuto Dialer Auto Redial (`packages/apps/Dialer`), Google AI / Live Translate / Mosey (`vendor/gms`, `vendor/lineage`, `vendor/pixel-style`, `vendor/rising`), LMOFreeform, GameSpace & Sandbox**.
+See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository commit index and direct links.
 
 ---
 
-## Quick Sync & Build Guide (`2026-11-28` Snapshot)
+## Key Features Included (`2026-11-30`)
+
+1. **Dynamic Island Split Secondary Bubble & Comprehensive Customizations (`frameworks/base`, `packages/apps/Personalizations`, `packages/apps/VendorSupport`)**
+   - Split multi-event secondary bubble (`SplitIslandStateMachine`, `SecondaryIslandCircle`) supporting Default and ColorOS styles, Elastic Detach / Scale & Pop / Slide & Fade animations, perimeter progress ring, multi-event badge, symmetric 5-bar waveform, and tap / long-press / swipe gestures.
+   - Complete `Settings > Personalize > Statusbar > Dynamic island` UI (`DynamicIslandSettings`, `dynamic_island_settings.xml`, full EN/AR strings and arrays, reset dialog).
+   - `ColorPickerPreference` safe `#AARRGGBB` / `0xAARRGGBB` default color parsing (fixing `NumberFormatException` on `"FF000000"`) and `alphaSlider` preview fix in `VendorSupport`.
+
+2. **Multi-Format & Multi-Weight Custom Font Picker (`frameworks/base`, `packages/apps/Personalizations`, `packages/apps/Settings`)**
+   - Supports `TTF`, `OTF`, `TTC`/`OTC` collections (e.g. multi-weight Arabic/Latin fonts), `WOFF 1.0`, `WOFF 2.0` (via `brotli-java`), Variable Fonts (`fvar`), `ZIP` archives, and multi-file selection.
+   - Atomic multi-face family installation (`IFontManager.installCustomFontFamily`, `UpdatableFontDir`, `FontController`) with Material 3 `FontCollectionPickerSheetTheme` bottom-sheet styling (`ThemeOverlay_Material3_DynamicColors_DayNight`).
+
+3. **XiaomiParts Suite (`device/xiaomi/miatoll/parts`, `kernel/xiaomi/sm6250`)**
+   - **Dynamic KCAL Display Color Calibration** with deferred neutral HSIC reset on disable in kernel.
+   - **Hardware-Calibrated Anti-Flicker Mode** (`Regular` vs `Low light` WLED5 DC dimming + CABC lock).
+   - **Vendor-Probed Display Resolution Switcher** (`qHD+` to `QHD+`, 15s auto-revert safety watchdog, QS tile).
+   - **Expressive Clear Speaker** (dual 5s lower + upper speaker acoustic cleaner, QS tile, wired/USB headset guard).
+
+4. **Prebuilt 32-bit Audio HAL, DeviceAsWebcam, Thermal & GMS Defaults (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`, `vendor/dolby`)**
+   - 32-bit prebuilt `audio.primary.atoll` HAL with `fakelogprint` shim, updated `mixer_paths_wcd937x.xml`, 24-bit profiles, and `vendor/dolby` v1.3.
+   - `DeviceAsWebcam` UVC support (`DeviceAsWebcamMiatoll`), relaxed normal/camera thermal-engine setpoints, LTE+ 0 kHz threshold, and `WITH_GMS := true` default.
+
+5. **KazeSU v1.0.1+ Kernel, Native 4.14 ARM64 KPM Runtime, SUSFS v2.4.0, KazeZygisk & Hideapps SU (`kernel/xiaomi/sm6250`, `KazeSU`, `KazeZygisk`)**
+   - Linux `4.14.357` source-built kernel (`clang-r547379`) with in-kernel **ARM64 KPM (`0.14.0` / `CONFIG_KPM=y`)**, **SUSFS v2.4.0**, **Hideapps SU**, **NoMount/KazeMount**, **True Stock SELinux Snapshot + `adbroot` sanitization**, `init.rc` ARM64 PAN/UAO fix, `ptrace_message` Zygisk fix, and portable `kazesu-4.14-complete` patch suite.
+   - Synchronized identically across [`kernel_xiaomi_sm6250`](https://github.com/FinalEditing/kernel_xiaomi_sm6250/tree/kazesu-2026-11-30), [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30), and [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30).
+
+6. **OmniJaws AQI, Quick Tap (`ColumbusService`), SystemUIClocks & Screen Lock Summary (`frameworks/base`, `lineage-sdk`, `packages/apps/Settings`, `packages/apps/SystemUIClocks`)**
+   - Added `OmniJawsClient` AQI/PM2.5/PM10 projections, Quick Tap broadcast/keys/WM hooks, `LMOClockCatalog` `R` import fix, and Knock Code summary identification.
+
+7. **Core Bringup, RW EXT4, Bypass Charging, Flash Notification & Multi-Biometrics (2026-11-26 – 2026-11-28)**
+   - RW EXT4 dynamic partitions (`device/xiaomi/miatoll`, `build/make`, `bootable/deprecated-ota`, `system/fs/fs_mgr`).
+   - Hardware Bypass Charging (`BYPASS_VOTER`), Shield UI/QS tile, and live 1s Battery Information telemetry.
+   - Universal Flash Notification customization, up to 25 fingerprints / 20 face templates, integrated MiuiCamera suite (`MiuiCamera`, `MIUIGallery`, `MIUIGalleryEditor`, `MiuiScanner`, `MiuiExtraPhoto`), Ghosuto Dialer Auto Redial, Google AI / Live Translate / Mosey, LMOFreeform, GameSpace & Sandbox.
+
+---
+
+## Quick Sync & Build Guide (`2026-11-30` Snapshot)
 
 ### 1. Initialize RisingOS-Revived (Android 17)
 ```bash
@@ -42,15 +52,18 @@ repo init -u https://github.com/RisingOS-Revived/android -b seventeen --git-lfs
 
 ### 2. Clone this Dated Local Manifest Branch
 ```bash
-git clone -b seventeen-2026-11-28 https://github.com/FinalEditing/local_manifests.git .repo/local_manifests
+git clone -b seventeen-2026-11-30 https://github.com/FinalEditing/local_manifests.git .repo/local_manifests
 ```
 
-### 3. Sync All Sources (including `kernel/xiaomi/sm6250/KernelSU` & `vendor/dolby`)
+### 3. Sync All Repositories
 ```bash
 repo sync -c --no-clone-bundle --optimized-fetch --prune --force-sync -j$(nproc --all)
 ```
 
-### 4. Security & Exclusions
-- Private signing keys (`vendor/lineage-priv/keys/*.pk8`) are intentionally excluded from public repositories (`lineage_miatoll.mk` uses `inherit-product-if-exists`).
-- Server-local build hooks (`build/soong/ui/build/config.go` SRA ninja) and auto-generated OTA JSON (`vendor/official_devices/OTA/device/VANILLA/miatoll.json`) are intentionally excluded.
-- Prebuilt kernel flashable zips and built APKs are excluded from git source history.
+### 4. Build RisingOS 9 for `miatoll`
+```bash
+source build/envsetup.sh
+riseup miatoll user
+m bacon -j$(nproc --all)
+```
+*(Optional: add private release keys in `vendor/lineage-priv/keys/keys.mk`, or toggle `WITH_GMS := false` in `device/xiaomi/miatoll/lineage_miatoll.mk` for Vanilla builds.)*
