@@ -2,7 +2,7 @@
 
 Complete, reproducible local manifest and reference repository for **Xiaomi Miatoll (SM6250 / Snapdragon 720G)** built on **RisingOS-Revived 9 (Android 17)** — dated snapshot **`2026-11-30`**.
 
-All **103 atomic commits** across **26 modified repositories** (plus **2 clean upstream mirrors**, **28 manifest repositories total**, and synced kernel mirrors [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30) & [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30)) are published on dedicated dated branches (`*-2026-11-30`) while preserving all earlier branches (`2026-11-27` and `*-2026-11-28`) intact.
+All **104 custom atomic commits** across **26 modified repositories** (plus 5 synced Material 3 `DolbyDaxUI` commits on [`vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30), the clean [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0-2026-11-30) mirror, **28 manifest repositories total**, and synced kernel mirrors [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30) & [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30)) are published on dedicated dated branches (`*-2026-11-30`) while preserving all earlier branches (`2026-11-27` and `*-2026-11-28`) intact.
 
 See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository commit index and direct links.
 
@@ -17,7 +17,7 @@ See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository c
 
 2. **Multi-Format & Multi-Weight Custom Font Picker (`frameworks/base`, `packages/apps/Personalizations`, `packages/apps/Settings`)**
    - Supports `TTF`, `OTF`, `TTC`/`OTC` collections (e.g. multi-weight Arabic/Latin fonts), `WOFF 1.0`, `WOFF 2.0` (via `brotli-java`), Variable Fonts (`fvar`), `ZIP` archives, and multi-file selection.
-   - Atomic multi-face family installation (`IFontManager.installCustomFontFamily`, `UpdatableFontDir`, `FontController`) with Material 3 `FontCollectionPickerSheetTheme` bottom-sheet styling (`ThemeOverlay_Material3_DynamicColors_DayNight`).
+   - Atomic multi-face family installation (`IFontManager.installCustomFontFamily`, `UpdatableFontDir`, `FontController`) with Material 3 `FontCollectionPickerSheetTheme` bottom-sheet styling (`ThemeOverlay_Material3_DynamicColors_DayNight`), plus `Theme.Settings.Expressive` Material/AppCompat color attribute completion (`28e72466ec5`).
 
 3. **XiaomiParts Suite (`device/xiaomi/miatoll/parts`, `kernel/xiaomi/sm6250`)**
    - **Dynamic KCAL Display Color Calibration** with deferred neutral HSIC reset on disable in kernel.
@@ -25,8 +25,8 @@ See [`CHANGELOG.md`](./CHANGELOG.md) for the complete repository-by-repository c
    - **Vendor-Probed Display Resolution Switcher** (`qHD+` to `QHD+`, 15s auto-revert safety watchdog, QS tile).
    - **Expressive Clear Speaker** (dual 5s lower + upper speaker acoustic cleaner, QS tile, wired/USB headset guard).
 
-4. **Prebuilt 32-bit Audio HAL, DeviceAsWebcam, Thermal & GMS Defaults (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`, `vendor/dolby`)**
-   - 32-bit prebuilt `audio.primary.atoll` HAL with `fakelogprint` shim, updated `mixer_paths_wcd937x.xml`, 24-bit profiles, and `vendor/dolby` v1.3.
+4. **Prebuilt 32-bit Audio HAL, Material 3 DolbyDaxUI v1.3, DeviceAsWebcam, Thermal & GMS Defaults (`device/xiaomi/miatoll`, `vendor/xiaomi/miatoll`, `vendor/dolby`)**
+   - 32-bit prebuilt `audio.primary.atoll` HAL with `fakelogprint` shim, updated `mixer_paths_wcd937x.xml`, 24-bit profiles, and `vendor/dolby` v1.3 (`4063df04b0`) with Material 3 borderless cards, audio-route profile switching, bidirectional BT Spatial Audio sync, 3 EQ styles, and dB toggle.
    - `DeviceAsWebcam` UVC support (`DeviceAsWebcamMiatoll`), relaxed normal/camera thermal-engine setpoints, LTE+ 0 kHz threshold, and `WITH_GMS := true` default.
 
 5. **KazeSU v1.0.1+ Kernel, Native 4.14 ARM64 KPM Runtime, SUSFS v2.4.0, KazeZygisk & Hideapps SU (`kernel/xiaomi/sm6250`, `KazeSU`, `KazeZygisk`)**

@@ -1,6 +1,6 @@
 # Complete Commit Reference — FinalEditing (`2026-11-30` Snapshot)
 
-This branch (`seventeen-2026-11-30`) indexes all **103 atomic commits** across **26 modified repositories** (plus 2 mirrored upstream dependencies, **28 repositories total** in [`miatoll.xml`](./miatoll.xml)) hosted under [`FinalEditing`](https://github.com/FinalEditing) on dedicated dated branches (`*-2026-11-30`).
+This branch (`seventeen-2026-11-30`) indexes all **104 custom atomic commits** across **26 modified repositories**, **5 Material 3 `DolbyDaxUI` sync commits** in [`FinalEditing/vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30), and the clean [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0-2026-11-30) upstream mirror (**28 repositories total** in [`miatoll.xml`](./miatoll.xml)) hosted under [`FinalEditing`](https://github.com/FinalEditing) on dedicated dated branches (`*-2026-11-30`).
 
 > Kernel mirrors (`kernel/xiaomi/sm6250` `kazesu-2026-11-30` @ [`62756be558`](https://github.com/FinalEditing/kernel_xiaomi_sm6250/commit/62756be558db60fa35318e5cf6a515195f3eda28)) are also synchronized identically on [`FinalEditing/kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu-2026-11-30) (`2d2c03ce6d`) and [`FinalEditing/Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu-2026-11-30) (`62756be558`).
 
@@ -15,7 +15,7 @@ This branch (`seventeen-2026-11-30`) indexes all **103 atomic commits** across *
 | [`KazeZygisk`](https://github.com/FinalEditing/KazeZygisk/tree/main-2026-11-30) | `kernel/xiaomi/sm6250/KernelSU/external/BuiltZygisk` | `main-2026-11-30` | 1 | [`650566559e`](https://github.com/FinalEditing/KazeZygisk/commit/650566559e8d6c02f9a1e628a82ebbc1f9544bf8) |
 | [`android_frameworks_base`](https://github.com/FinalEditing/android_frameworks_base/tree/seventeen-2026-11-30) | `frameworks/base` | `seventeen-2026-11-30` | 11 | [`e264f6fcb2`](https://github.com/FinalEditing/android_frameworks_base/commit/e264f6fcb2b634c572ea1e33fdfb04b11d5676c5) |
 | [`android_lineage-sdk`](https://github.com/FinalEditing/android_lineage-sdk/tree/seventeen-2026-11-30) | `lineage-sdk` | `seventeen-2026-11-30` | 3 | [`c6e7990968`](https://github.com/FinalEditing/android_lineage-sdk/commit/c6e7990968bff0063e52e780173dcd8fe917d585) |
-| [`android_packages_apps_Settings`](https://github.com/FinalEditing/android_packages_apps_Settings/tree/seventeen-2026-11-30) | `packages/apps/Settings` | `seventeen-2026-11-30` | 8 | [`b86f7f9996`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/b86f7f99965536162e8ce611e8b647bccdcc884d) |
+| [`android_packages_apps_Settings`](https://github.com/FinalEditing/android_packages_apps_Settings/tree/seventeen-2026-11-30) | `packages/apps/Settings` | `seventeen-2026-11-30` | 9 | [`28e72466ec`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/28e72466ec570e02c90906db339351131bc22695) |
 | [`android_packages_apps_Personalizations`](https://github.com/FinalEditing/android_packages_apps_Personalizations/tree/seventeen-2026-11-30) | `packages/apps/Personalizations` | `seventeen-2026-11-30` | 3 | [`996fb13204`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/996fb13204e4b0dfc7a0d8069e398f47a099df73) |
 | [`android_packages_apps_VendorSupport`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/tree/seventeen-2026-11-30) | `packages/apps/VendorSupport` | `seventeen-2026-11-30` | 1 | [`af83637469`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/af8363746977089c5ec5a7fd5dc5640f2f373b21) |
 | [`packages_apps_SystemUIClocks`](https://github.com/FinalEditing/packages_apps_SystemUIClocks/tree/cnb-2026-11-30) | `packages/apps/SystemUIClocks` | `cnb-2026-11-30` | 1 | [`4b2aece2b5`](https://github.com/FinalEditing/packages_apps_SystemUIClocks/commit/4b2aece2b54c857b56bb268d0520c522ab5b6ec6) |
@@ -34,7 +34,7 @@ This branch (`seventeen-2026-11-30`) indexes all **103 atomic commits** across *
 | [`android_bootable_deprecated-ota`](https://github.com/FinalEditing/android_bootable_deprecated-ota/tree/lineage-24.0-2026-11-30) | `bootable/deprecated-ota` | `lineage-24.0-2026-11-30` | 1 | [`3b76bb998f`](https://github.com/FinalEditing/android_bootable_deprecated-ota/commit/3b76bb998f84f47896d6da5a2b01b0c149456c7c) |
 | [`android_build`](https://github.com/FinalEditing/android_build/tree/seventeen-2026-11-30) | `build/make` | `seventeen-2026-11-30` | 1 | [`272f6f10b4`](https://github.com/FinalEditing/android_build/commit/272f6f10b48f59ddda3be9ce034da1d450d9a182) |
 | [`android_system_fs_fs_mgr`](https://github.com/FinalEditing/android_system_fs_fs_mgr/tree/cnb-2026-11-30) | `system/fs/fs_mgr` | `cnb-2026-11-30` | 1 | [`ac85f576d0`](https://github.com/FinalEditing/android_system_fs_fs_mgr/commit/ac85f576d084eb8b92554c7109357da17274bbe1) |
-| [`vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30) | `vendor/dolby` | `v1.3-2026-11-30` | 0 (Mirror) | [`b054591df6`](https://github.com/FinalEditing/vendor_dolby/commit/b054591df6edc7255b056a44b60de7cab9aed6cd) |
+| [`vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30) | `vendor/dolby` | `v1.3-2026-11-30` | 5 (Upstream M3) | [`4063df04b0`](https://github.com/FinalEditing/vendor_dolby/commit/4063df04b024d0f24ee6d7c716a86011b8428b8b) |
 | [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0-2026-11-30) | `hardware/sony/timekeep` | `lineage-24.0-2026-11-30` | 0 (Mirror) | [`f6b29148a0`](https://github.com/FinalEditing/android_hardware_sony_timekeep/commit/f6b29148a02ca400c65b9d32825ae75dc277462d) |
 
 ---
@@ -146,6 +146,7 @@ This branch (`seventeen-2026-11-30`) indexes all **103 atomic commits** across *
 | 6 | [`2e6d552e141`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/2e6d552e1411f473aaff0d1aad6e8434d580f3fc) | AbdoElbanaa | Settings: Add Flash Notification customization screen, custom values dialog, and tests |
 | 7 | [`cd048efff6b`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/cd048efff6b01bd2c2ff6b6c3abccddbf781e0be) | EliteDarkKaiser | Settings: Identify Knock Code in screen lock summary |
 | 8 | [`b86f7f99965`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/b86f7f99965536162e8ce611e8b647bccdcc884d) | AbdoElbanaa | Settings: Link brotli-java in Settings-core for WOFF2 font decoding |
+| 9 | [`28e72466ec5`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/28e72466ec570e02c90906db339351131bc22695) | AbdoElbanaa | Settings: Provide Material/AppCompat color attributes in Expressive theme |
 
 ### [`FinalEditing/android_packages_apps_Personalizations`](https://github.com/FinalEditing/android_packages_apps_Personalizations/tree/seventeen-2026-11-30) — `packages/apps/Personalizations` (`seventeen-2026-11-30`)
 
@@ -274,9 +275,15 @@ This branch (`seventeen-2026-11-30`) indexes all **103 atomic commits** across *
 | :-: | :--- | :--- | :--- |
 | 1 | [`ac85f57`](https://github.com/FinalEditing/android_system_fs_fs_mgr/commit/ac85f576d084eb8b92554c7109357da17274bbe1) | AbdoElbanaa | fs_mgr: Force dynamic logical partitions writable in dm-linear |
 
-### [`FinalEditing/vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30) — `vendor/dolby` (`v1.3-2026-11-30` — Upstream Mirror)
+### [`FinalEditing/vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3-2026-11-30) — `vendor/dolby` (`v1.3-2026-11-30` & `v1.3`)
 
-- Mirrors upstream HEAD [`b054591df6`](https://github.com/FinalEditing/vendor_dolby/commit/b054591df6edc7255b056a44b60de7cab9aed6cd).
+| # | Commit | Author | Subject |
+| :-: | :--- | :--- | :--- |
+| 1 | [`ddfe18e990`](https://github.com/FinalEditing/vendor_dolby/commit/ddfe18e990a73f4218ee7e8cdaf2b52efb63b121) | Arindam Bhattacharjee | dolby: DolbyDaxUI: Redesign DolbyDaxUI with Material 3 |
+| 2 | [`cac71ca1ac`](https://github.com/FinalEditing/vendor_dolby/commit/cac71ca1acd66c9ccc190fbae91ca9b3e4ca25a7) | Arindam Bhattacharjee | Dolby: DolbyDaxUI: Improvement related to profile switching, while device audio route change |
+| 3 | [`ad46ea47b5`](https://github.com/FinalEditing/vendor_dolby/commit/ad46ea47b521344039783389deb8030803e53d9b) | Arindam Bhattacharjee | dolby: DolbyDaxUI: Ensure reliable bidirectional Bluetooth Spatial Audio sync |
+| 4 | [`896f47b72d`](https://github.com/FinalEditing/vendor_dolby/commit/896f47b72d4819734555dc8f9b8c6bf240d30e94) | Arindam Bhattacharjee | dolby: DolbyDaxUI: Add 3 selectable Graphic Equalizer styles and dB value toggle |
+| 5 | [`4063df04b0`](https://github.com/FinalEditing/vendor_dolby/commit/4063df04b024d0f24ee6d7c716a86011b8428b8b) | Arindam Bhattacharjee | dolby: DolbyDaxUI: Switch Settings and profile configuration to borderless Material 3 cards |
 
 ### [`FinalEditing/android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0-2026-11-30) — `hardware/sony/timekeep` (`lineage-24.0-2026-11-30` — Upstream Mirror)
 
