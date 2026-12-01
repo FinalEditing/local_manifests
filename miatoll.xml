@@ -32,6 +32,9 @@
   <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen" />
 
   <!-- Hardware Interfaces -->
+  <remove-project name="android_hardware_interfaces" />
+  <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="finalediting" revision="seventeen" />
+
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
   <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0" />
 
@@ -48,8 +51,14 @@
   <remove-project name="android_packages_apps_LMOFreeform" />
   <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="finalediting" revision="seventeen" />
 
+  <remove-project name="android_packages_apps_Launcher3" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="finalediting" revision="seventeen" />
+
   <remove-project name="android_packages_apps_LineageParts" />
   <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="finalediting" revision="seventeen" />
+
+  <remove-project name="android_packages_apps_LockStyles" />
+  <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="finalediting" revision="seventeen" />
 
   <remove-project name="android_packages_apps_Personalizations" />
   <project path="packages/apps/Personalizations" name="android_packages_apps_Personalizations" remote="finalediting" revision="seventeen" />
@@ -69,6 +78,9 @@
   <!-- Vendor Overlays & GMS -->
   <remove-project name="android_vendor_gms" />
   <project path="vendor/gms" name="android_vendor_gms" remote="finalediting" revision="seventeen" clone-depth="1" />
+
+  <remove-project name="android_vendor_google_apps_SettingsGoogle" />
+  <project path="vendor/google/apps/SettingsGoogle" name="android_vendor_google_apps_SettingsGoogle" remote="finalediting" revision="seventeen" />
 
   <remove-project name="android_vendor_lineage" />
   <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen" />
