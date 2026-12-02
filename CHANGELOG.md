@@ -1,29 +1,29 @@
 # Complete Commit Reference — FinalEditing (Unified Android 17)
 
-This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commits** across **30 modified manifest repositories**, **5 Material 3 `DolbyDaxUI` sync commits** in [`FinalEditing/vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3), and the clean [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0) upstream mirror (**32 repositories total** in [`miatoll.xml`](./miatoll.xml)) hosted under [`FinalEditing`](https://github.com/FinalEditing) on each repository's single canonical branch, alongside the standalone [`FinalEditing/ObsidianStudio`](https://github.com/FinalEditing/ObsidianStudio/tree/main) companion app (6 commits) and synchronized kernel mirrors.
+This canonical branch (`seventeen`) indexes all **179 custom/ported atomic commits** across **30 modified manifest repositories**, **5 Material 3 `DolbyDaxUI` sync commits** in [`FinalEditing/vendor_dolby`](https://github.com/FinalEditing/vendor_dolby/tree/v1.3), and the clean [`android_hardware_sony_timekeep`](https://github.com/FinalEditing/android_hardware_sony_timekeep/tree/lineage-24.0) upstream mirror (**32 repositories total** in [`miatoll.xml`](./miatoll.xml)) hosted under [`FinalEditing`](https://github.com/FinalEditing) on each repository's single canonical branch, alongside the standalone [`FinalEditing/ObsidianStudio`](https://github.com/FinalEditing/ObsidianStudio/tree/main) companion app (7 commits) and synchronized kernel mirrors.
 
 ## Index by Repository
 
 | Repository | Local Path | Branch | Commits | HEAD |
 | :--- | :--- | :---: | :---: | :--- |
-| [`device_xiaomi_miatoll`](https://github.com/FinalEditing/device_xiaomi_miatoll/tree/17) | `device/xiaomi/miatoll` | `17` | 20 | [`74b4767454`](https://github.com/FinalEditing/device_xiaomi_miatoll/commit/74b4767454ee1e53daeb8285c37f1453405d9005) |
+| [`device_xiaomi_miatoll`](https://github.com/FinalEditing/device_xiaomi_miatoll/tree/17) | `device/xiaomi/miatoll` | `17` | 21 | [`fd4c41e50a`](https://github.com/FinalEditing/device_xiaomi_miatoll/commit/fd4c41e50ad1b5361381f7477e06e90129bd4524) |
 | [`vendor_xiaomi_miatoll`](https://github.com/FinalEditing/vendor_xiaomi_miatoll/tree/17) | `vendor/xiaomi/miatoll` | `17` | 3 | [`71b9e03078`](https://github.com/FinalEditing/vendor_xiaomi_miatoll/commit/71b9e03078e6f3a44419eef3d0a4ed327d4c56fc) |
 | [`kernel_xiaomi_sm6250`](https://github.com/FinalEditing/kernel_xiaomi_sm6250/tree/kazesu) | `kernel/xiaomi/sm6250` | `kazesu` | 29 | [`ff29e71d2b`](https://github.com/FinalEditing/kernel_xiaomi_sm6250/commit/ff29e71d2bb95362af6b3a1d61e701e88f42db3f) |
 | [`KazeSU`](https://github.com/FinalEditing/KazeSU/tree/main) | `kernel/xiaomi/sm6250/KernelSU` | `main` | 10 | [`d69b560f03`](https://github.com/FinalEditing/KazeSU/commit/d69b560f0392eef666760868cea94ee298aab0b9) |
 | [`KazeZygisk`](https://github.com/FinalEditing/KazeZygisk/tree/main) | `kernel/xiaomi/sm6250/KernelSU/external/BuiltZygisk` | `main` | 1 | [`650566559e`](https://github.com/FinalEditing/KazeZygisk/commit/650566559e8d6c02f9a1e628a82ebbc1f9544bf8) |
-| [`android_frameworks_base`](https://github.com/FinalEditing/android_frameworks_base/tree/seventeen) | `frameworks/base` | `seventeen` | 29 | [`00555fcc9a`](https://github.com/FinalEditing/android_frameworks_base/commit/00555fcc9a625fc28dded3456ab6747c37377a40) |
+| [`android_frameworks_base`](https://github.com/FinalEditing/android_frameworks_base/tree/seventeen) | `frameworks/base` | `seventeen` | 33 | [`1d7d5d4a55`](https://github.com/FinalEditing/android_frameworks_base/commit/1d7d5d4a55f534eea21f210d1004d98bd1cb4f46) |
 | [`android_lineage-sdk`](https://github.com/FinalEditing/android_lineage-sdk/tree/seventeen) | `lineage-sdk` | `seventeen` | 3 | [`c6e7990968`](https://github.com/FinalEditing/android_lineage-sdk/commit/c6e7990968bff0063e52e780173dcd8fe917d585) |
-| [`android_packages_apps_LockStyles`](https://github.com/FinalEditing/android_packages_apps_LockStyles/tree/seventeen) | `packages/apps/LockStyles` | `seventeen` | 18 | [`81b6202bdb`](https://github.com/FinalEditing/android_packages_apps_LockStyles/commit/81b6202bdb6eb7dce89bb11fa9a7b32b70df394a) |
+| [`android_packages_apps_LockStyles`](https://github.com/FinalEditing/android_packages_apps_LockStyles/tree/seventeen) | `packages/apps/LockStyles` | `seventeen` | 19 | [`8f1af92565`](https://github.com/FinalEditing/android_packages_apps_LockStyles/commit/8f1af92565e32ce463d832ab9f7c395aefd9f272) |
 | [`android_packages_apps_Launcher3`](https://github.com/FinalEditing/android_packages_apps_Launcher3/tree/seventeen) | `packages/apps/Launcher3` | `seventeen` | 3 | [`a40b5f30fd`](https://github.com/FinalEditing/android_packages_apps_Launcher3/commit/a40b5f30fd83b38f01b4e829ce1d44688ede5d08) |
 | [`android_packages_apps_Settings`](https://github.com/FinalEditing/android_packages_apps_Settings/tree/seventeen) | `packages/apps/Settings` | `seventeen` | 10 | [`5a8c34e2c2`](https://github.com/FinalEditing/android_packages_apps_Settings/commit/5a8c34e2c2a0df7b79fc52733f72ddc47b400ba1) |
-| [`android_packages_apps_Personalizations`](https://github.com/FinalEditing/android_packages_apps_Personalizations/tree/seventeen) | `packages/apps/Personalizations` | `seventeen` | 5 | [`ffedb8d389`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/ffedb8d38984784a11bcda58b940627721e43fdf) |
-| [`android_packages_apps_VendorSupport`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/tree/seventeen) | `packages/apps/VendorSupport` | `seventeen` | 3 | [`4acae66676`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/4acae66676aa31f80e26f4e6f491a0a7c41a1373) |
+| [`android_packages_apps_Personalizations`](https://github.com/FinalEditing/android_packages_apps_Personalizations/tree/seventeen) | `packages/apps/Personalizations` | `seventeen` | 6 | [`e38cdfd498`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/e38cdfd49800d594e47a5433859ba1307c95ea7b) |
+| [`android_packages_apps_VendorSupport`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/tree/seventeen) | `packages/apps/VendorSupport` | `seventeen` | 4 | [`c793532474`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/c793532474e42732bd1f4888c68d8873d7438757) |
 | [`packages_apps_SystemUIClocks`](https://github.com/FinalEditing/packages_apps_SystemUIClocks/tree/cnb) | `packages/apps/SystemUIClocks` | `cnb` | 1 | [`4b2aece2b5`](https://github.com/FinalEditing/packages_apps_SystemUIClocks/commit/4b2aece2b54c857b56bb268d0520c522ab5b6ec6) |
 | [`android_packages_apps_LineageParts`](https://github.com/FinalEditing/android_packages_apps_LineageParts/tree/seventeen) | `packages/apps/LineageParts` | `seventeen` | 1 | [`5e35f34fb6`](https://github.com/FinalEditing/android_packages_apps_LineageParts/commit/5e35f34fb627354d0c5cc8edbb572ce74e2c7f1d) |
-| [`android_packages_apps_Dialer`](https://github.com/FinalEditing/android_packages_apps_Dialer/tree/17) | `packages/apps/Dialer` | `17` | 2 | [`0fee0c62d5`](https://github.com/FinalEditing/android_packages_apps_Dialer/commit/0fee0c62d56b667257c0687a4fe80bd19c6102c4) |
+| [`android_packages_apps_Dialer`](https://github.com/FinalEditing/android_packages_apps_Dialer/tree/17) | `packages/apps/Dialer` | `17` | 3 | [`6c735d0195`](https://github.com/FinalEditing/android_packages_apps_Dialer/commit/6c735d019538f9541c7b1cad1903bfb371c4d276) |
 | [`android_packages_apps_FaceUnlock`](https://github.com/FinalEditing/android_packages_apps_FaceUnlock/tree/seventeen) | `packages/apps/FaceUnlock` | `seventeen` | 1 | [`c9270bfc0b`](https://github.com/FinalEditing/android_packages_apps_FaceUnlock/commit/c9270bfc0b3103fe336f266a7223dfd33ed9c6a2) |
 | [`android_packages_apps_GameSpace`](https://github.com/FinalEditing/android_packages_apps_GameSpace/tree/seventeen) | `packages/apps/GameSpace` | `seventeen` | 10 | [`5e9e0a6f26`](https://github.com/FinalEditing/android_packages_apps_GameSpace/commit/5e9e0a6f26b96e4558b83fd0972d4178677612f8) |
-| [`android_packages_apps_LMOFreeform`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/tree/seventeen) | `packages/apps/LMOFreeform` | `seventeen` | 3 | [`369d235bd0`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/commit/369d235bd0f00c81ff3b39430f60c1fd972eabe5) |
+| [`android_packages_apps_LMOFreeform`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/tree/seventeen) | `packages/apps/LMOFreeform` | `seventeen` | 4 | [`812ef92012`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/commit/812ef92012160d8ac8fe5080a7926480df851339) |
 | [`android_packages_apps_Sandbox`](https://github.com/FinalEditing/android_packages_apps_Sandbox/tree/seventeen) | `packages/apps/Sandbox` | `seventeen` | 2 | [`30f71ed9c8`](https://github.com/FinalEditing/android_packages_apps_Sandbox/commit/30f71ed9c89e5422e055680698081460ad7eac13) |
 | [`android_vendor_gms`](https://github.com/FinalEditing/android_vendor_gms/tree/seventeen) | `vendor/gms` | `seventeen` | 4 | [`9ec6b2be57`](https://github.com/FinalEditing/android_vendor_gms/commit/9ec6b2be57137aeb90d5e12b0bf89b1f1ba2b2d8) |
 | [`android_vendor_google_apps_SettingsGoogle`](https://github.com/FinalEditing/android_vendor_google_apps_SettingsGoogle/tree/seventeen) | `vendor/google/apps/SettingsGoogle` | `seventeen` | 1 | [`79ca47d628`](https://github.com/FinalEditing/android_vendor_google_apps_SettingsGoogle/commit/79ca47d628af829c7287aa0ad244dbeb51e655cd) |
@@ -43,7 +43,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 
 | Repository | Purpose | Branch | Commits | HEAD |
 | :--- | :--- | :---: | :---: | :--- |
-| [`ObsidianStudio`](https://github.com/FinalEditing/ObsidianStudio/tree/main) | Standalone Root/AI Manager APK (`v1.0.0` – `v1.1.4-ObsidianAI`) | `main` | 6 | [`89b5fd9612`](https://github.com/FinalEditing/ObsidianStudio/commit/89b5fd9612f8c48f62de41b2e2d159f0c2888278) |
+| [`ObsidianStudio`](https://github.com/FinalEditing/ObsidianStudio/tree/main) | Standalone Root/AI Manager APK (`v1.0.0` – `v1.1.5-ObsidianAI`) | `main` | 7 | [`8b6145fdaa`](https://github.com/FinalEditing/ObsidianStudio/commit/8b6145fdaa08429689c180f255122aaa2341d05b) |
 | [`Kernel23`](https://github.com/FinalEditing/Kernel23/tree/kazesu) | Obsidian Kernel Mirror (identical tree `c72c5e82b4f9`) | `kazesu` | 29 (Mirror) | [`ff29e71d2b`](https://github.com/FinalEditing/Kernel23/commit/ff29e71d2bb95362af6b3a1d61e701e88f42db3f) |
 | [`kazesu-kernel`](https://github.com/FinalEditing/kazesu-kernel/tree/kazesu) | KazeSU CI Kernel Mirror (identical tree `c72c5e82b4f9`) | `kazesu` | 29 (Mirror) | [`c79e9f3e05`](https://github.com/FinalEditing/kazesu-kernel/commit/c79e9f3e05afb4f96f95a300070b5b223327adde) |
 
@@ -75,6 +75,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 18 | [`5582711`](https://github.com/FinalEditing/device_xiaomi_miatoll/commit/558271141787c5ca086fb468c56cc577e13abb69) | AbdoElbanaa | miatoll: Enable WITH_GMS by default in lineage_miatoll.mk |
 | 19 | [`0ac9bfe`](https://github.com/FinalEditing/device_xiaomi_miatoll/commit/0ac9bfeb674927fabb4820134675afb142d04807) | AbdoElbanaa | miatoll: overlay: Add product RRO packages for rounded UI corners |
 | 20 | [`74b4767`](https://github.com/FinalEditing/device_xiaomi_miatoll/commit/74b4767454ee1e53daeb8285c37f1453405d9005) | AbdoElbanaa | miatoll: WifiOverlay: Disable non-DBS bridged SoftAP for WCN3990 |
+| 21 | [`fd4c41e`](https://github.com/FinalEditing/device_xiaomi_miatoll/commit/fd4c41e50ad1b5361381f7477e06e90129bd4524) | AbdoElbanaa | miatoll: Enable VoLTE, VoWiFi (WFC), and QTI IWLAN concurrent mode |
 
 ### [`FinalEditing/vendor_xiaomi_miatoll`](https://github.com/FinalEditing/vendor_xiaomi_miatoll/tree/17) — `vendor/xiaomi/miatoll` (`17`)
 
@@ -174,6 +175,10 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 27 | [`1264c61fef07`](https://github.com/FinalEditing/android_frameworks_base/commit/1264c61fef071faca6c4cbde3fd9ab8d54158e29) | Ghosuto | SystemUI: Hide stale AOD content when waking to unlock |
 | 28 | [`2e124fb7ebb0`](https://github.com/FinalEditing/android_frameworks_base/commit/2e124fb7ebb0e516714ae353e2ae7196a341a8d2) | Ghosuto | SystemUI: Fix clock glass blur persistence |
 | 29 | [`00555fcc9a62`](https://github.com/FinalEditing/android_frameworks_base/commit/00555fcc9a625fc28dded3456ab6747c37377a40) | AbdoElbanaa | SystemUI: Adapt LockStyles ClockMaker/ClockStyle for RisingOS and enable Direct Boot DE storage |
+| 30 | [`1b1b66ac2c1d`](https://github.com/FinalEditing/android_frameworks_base/commit/1b1b66ac2c1d3576366e35e74fdc357ea191d884) | AbdoElbanaa | SystemUI: Implement Lunaris combined dual-SIM signal, themed loader, and classic status bar icons |
+| 31 | [`ba3ec9b2285c`](https://github.com/FinalEditing/android_frameworks_base/commit/ba3ec9b2285c37d55c62b860bdbe3b2403092eff) | AbdoElbanaa | SystemUI: Hide legacy keyguard slice and smartspace date when custom clock is active |
+| 32 | [`593c4c0d56b1`](https://github.com/FinalEditing/android_frameworks_base/commit/593c4c0d56b1ac9d512bd7c5a9c296488e7ffc39) | AbdoElbanaa | SystemUI: Add lockscreen notification icon bar alignment, style, and offset controls |
+| 33 | [`1d7d5d4a55f5`](https://github.com/FinalEditing/android_frameworks_base/commit/1d7d5d4a55f534eea21f210d1004d98bd1cb4f46) | AbdoElbanaa | SystemUI: Allow any widget on Glanceable Hub and fix widget picker permissions |
 
 ### [`FinalEditing/android_lineage-sdk`](https://github.com/FinalEditing/android_lineage-sdk/tree/seventeen) — `lineage-sdk` (`seventeen`)
 
@@ -205,6 +210,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 16 | [`6877064845`](https://github.com/FinalEditing/android_packages_apps_LockStyles/commit/6877064845dedd105cf69840b482059e39f5d400) | AbdoElbanaa | LockStyles: Adapt Lunaris utils, WallpaperZoom, and Settings integration for RisingOS |
 | 17 | [`04e543f2ae`](https://github.com/FinalEditing/android_packages_apps_LockStyles/commit/04e543f2aea1dc8a6b4b31ab9f38373fe1c73b41) | AbdoElbanaa | LockStyles: Enable Direct Boot awareness and DE storage fallback |
 | 18 | [`81b6202bdb`](https://github.com/FinalEditing/android_packages_apps_LockStyles/commit/81b6202bdb6eb7dce89bb11fa9a7b32b70df394a) | AbdoElbanaa | LockStyles: Guard ContentObserver registrations and declare SystemUI provider queries |
+| 19 | [`8f1af92565`](https://github.com/FinalEditing/android_packages_apps_LockStyles/commit/8f1af92565e32ce463d832ab9f7c395aefd9f272) | AbdoElbanaa | LockStyles: Fix Smartspace key and add lockscreen compact notification icon settings |
 
 ### [`FinalEditing/android_packages_apps_Launcher3`](https://github.com/FinalEditing/android_packages_apps_Launcher3/tree/seventeen) — `packages/apps/Launcher3` (`seventeen`)
 
@@ -238,6 +244,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 3 | [`996fb132`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/996fb13204e4b0dfc7a0d8069e398f47a099df73) | AbdoElbanaa | Personalizations: Add Split Secondary Bubble and full Dynamic Island settings |
 | 4 | [`4535d59a`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/4535d59a6786cd63b55432e54d6ef6d8ef611bd7) | AbdoElbanaa | Personalizations: Broadcast mobile icon reload on signal and icon pack changes |
 | 5 | [`ffedb8d3`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/ffedb8d38984784a11bcda58b940627721e43fdf) | AbdoElbanaa | Personalizations: Load shared depth models from LockStyles on demand |
+| 6 | [`e38cdfd4`](https://github.com/FinalEditing/android_packages_apps_Personalizations/commit/e38cdfd49800d594e47a5433859ba1307c95ea7b) | AbdoElbanaa | Personalizations: Add lockscreen compact notification icon settings (EN/AR) |
 
 ### [`FinalEditing/android_packages_apps_VendorSupport`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/tree/seventeen) — `packages/apps/VendorSupport` (`seventeen`)
 
@@ -246,6 +253,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 1 | [`af83637`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/af8363746977089c5ec5a7fd5dc5640f2f373b21) | AbdoElbanaa | VendorSupport: Fix hex ARGB color parsing and alpha preview in ColorPickerPreference |
 | 2 | [`a248d57`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/a248d578ac8e8376062c3a16855c47532723add6) | AbdoElbanaa | VendorSupport: Add status_bar_combine_signal_icons to RisingSettingsConstants |
 | 3 | [`4acae66`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/4acae66676aa31f80e26f4e6f491a0a7c41a1373) | AbdoElbanaa | VendorSupport: Stream shared depth models from LockStyles ContentProvider |
+| 4 | [`c793532`](https://github.com/FinalEditing/android_packages_apps_VendorSupport/commit/c793532474e42732bd1f4888c68d8873d7438757) | AbdoElbanaa | VendorSupport: Add status_bar_combine_themed_stacked and status_bar_classic_icons keys |
 
 ### [`FinalEditing/packages_apps_SystemUIClocks`](https://github.com/FinalEditing/packages_apps_SystemUIClocks/tree/cnb) — `packages/apps/SystemUIClocks` (`cnb`)
 
@@ -265,6 +273,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | :-: | :--- | :--- | :--- |
 | 1 | [`36a3ce486`](https://github.com/FinalEditing/android_packages_apps_Dialer/commit/36a3ce486b3aba0f7b34c98f46b818067eec9a58) | AbdoElbanaa | Dialer: Disambiguate ContentProvider authorities to coexist with GoogleDialer |
 | 2 | [`0fee0c62d`](https://github.com/FinalEditing/android_packages_apps_Dialer/commit/0fee0c62d56b667257c0687a4fe80bd19c6102c4) | AbdoElbanaa | Dialer: Implement advanced Auto Redial engine and Material 3 Expressive UI |
+| 3 | [`6c735d019`](https://github.com/FinalEditing/android_packages_apps_Dialer/commit/6c735d019538f9541c7b1cad1903bfb371c4d276) | AbdoElbanaa | Dialer: Integrate full SIP calling support with Linphone SDK 5.5.45 |
 
 ### [`FinalEditing/android_packages_apps_FaceUnlock`](https://github.com/FinalEditing/android_packages_apps_FaceUnlock/tree/seventeen) — `packages/apps/FaceUnlock` (`seventeen`)
 
@@ -294,6 +303,7 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 1 | [`07ed945`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/commit/07ed9456820766a2f561c053339de6aeadb11594) | AbdoElbanaa | LMOFreeform: Add native/LMO freeform launch mode switch (default LMO) |
 | 2 | [`2b20613`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/commit/2b2061319afd4157bcf98915702d2bd2c0e5c9b1) | AbdoElbanaa | LMOFreeform: Adopt edge-to-edge fullscreen pill design and gesture/button controls |
 | 3 | [`369d235`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/commit/369d235bd0f00c81ff3b39430f60c1fd972eabe5) | AbdoElbanaa | sidebar: Update for Android 17 with Bubble launch popup, Room v6, gaming observer, and auto-hide |
+| 4 | [`812ef92`](https://github.com/FinalEditing/android_packages_apps_LMOFreeform/commit/812ef92012160d8ac8fe5080a7926480df851339) | AbdoElbanaa | LMOFreeform: Fix landscape IME window sizing and touch coordinate scaling |
 
 ### [`FinalEditing/android_packages_apps_Sandbox`](https://github.com/FinalEditing/android_packages_apps_Sandbox/tree/seventeen) — `packages/apps/Sandbox` (`seventeen`)
 
@@ -396,3 +406,4 @@ This canonical branch (`seventeen`) indexes all **169 custom/ported atomic commi
 | 4 | [`945889ad3e`](https://github.com/FinalEditing/ObsidianStudio/commit/945889ad3e60b9a91790e177675b610c7c3a3509) | AbdoElbanaa | fix(sensors,ai,analytics): filter BCL zones, read GPU/SuSFS accurately, calibrate AI thermal guard, and auto-start session analytics (v1.1.2) |
 | 5 | [`840e29a41b`](https://github.com/FinalEditing/ObsidianStudio/commit/840e29a41bbb2900b202d189782406d9fd7e7967) | AbdoElbanaa | perf(root,sysfs,ui): fix persistent su termination bug, batch sysfs I/O 30x faster, prefer hardware BYPASS_VOTER, and add optimistic UI (v1.1.3) |
 | 6 | [`89b5fd9612`](https://github.com/FinalEditing/ObsidianStudio/commit/89b5fd9612f8c48f62de41b2e2d159f0c2888278) | AbdoElbanaa | fix(profiles,cpu): align util_margin to kernel percentage range (100-200%) and respect QTI cpuidle (v1.1.4) |
+| 7 | [`8b6145fdaa`](https://github.com/FinalEditing/ObsidianStudio/commit/8b6145fdaa08429689c180f255122aaa2341d05b) | AbdoElbanaa | feat(display,vibration): split Display & Vibration studios, add AW8624 + system haptics customizations & persistent boot/drift restore (v1.1.5) |
