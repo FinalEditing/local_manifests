@@ -36,7 +36,7 @@
   <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
-  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0" />
+  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0-sync-20261224" />
 
   <!-- Packages / Apps -->
   <remove-project name="LineageOS/android_packages_apps_Dialer" />
