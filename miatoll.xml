@@ -26,14 +26,14 @@
 
   <!-- Framework & SDK -->
   <remove-project name="android_frameworks_base-new" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="finalediting" revision="seventeen" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="finalediting" revision="seventeen-sync-20261224" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <remove-project name="android_lineage-sdk" />
-  <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen" />
+  <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <!-- Hardware Interfaces -->
   <remove-project name="android_hardware_interfaces" />
-  <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="finalediting" revision="seventeen" />
+  <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
   <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0" />
@@ -46,28 +46,28 @@
   <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="finalediting" revision="seventeen" />
 
   <remove-project name="android_packages_apps_GameSpace" />
-  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_packages_apps_LMOFreeform" />
   <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="finalediting" revision="seventeen" />
 
   <remove-project name="android_packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_packages_apps_LineageParts" />
-  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_packages_apps_LockStyles" />
-  <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_packages_apps_Personalizations" />
-  <project path="packages/apps/Personalizations" name="android_packages_apps_Personalizations" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/Personalizations" name="android_packages_apps_Personalizations" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_packages_apps_Sandbox" />
   <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="finalediting" revision="seventeen" />
 
   <remove-project name="android_packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="finalediting" revision="seventeen" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="finalediting" revision="seventeen-sync-20261224" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
 
   <remove-project name="packages_apps_SystemUIClocks" />
   <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="finalediting" revision="cnb" />
@@ -80,22 +80,22 @@
   <project path="vendor/gms" name="android_vendor_gms" remote="finalediting" revision="seventeen" clone-depth="1" />
 
   <remove-project name="android_vendor_google_apps_SettingsGoogle" />
-  <project path="vendor/google/apps/SettingsGoogle" name="android_vendor_google_apps_SettingsGoogle" remote="finalediting" revision="seventeen" />
+  <project path="vendor/google/apps/SettingsGoogle" name="android_vendor_google_apps_SettingsGoogle" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_vendor_lineage" />
-  <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen" />
+  <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <remove-project name="android_vendor_pixel-style" />
   <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="finalediting" revision="seventeen" />
 
   <remove-project name="android_vendor_rising" />
-  <project path="vendor/rising" name="android_vendor_rising" remote="finalediting" revision="seventeen" />
+  <project path="vendor/rising" name="android_vendor_rising" remote="finalediting" revision="seventeen-sync-20261224" />
 
   <!-- ====================================================================== -->
   <!-- Xiaomi Miatoll (SM6250) Device, Vendor, Kernel, KazeSU & Hardware      -->
   <!-- ====================================================================== -->
 
-  <project path="device/xiaomi/miatoll" name="device_xiaomi_miatoll" remote="finalediting" revision="17" />
+  <project path="device/xiaomi/miatoll" name="device_xiaomi_miatoll" remote="finalediting" revision="17-sync-20261224" />
   <project path="vendor/xiaomi/miatoll" name="vendor_xiaomi_miatoll" remote="finalediting" revision="17" clone-depth="1" />
   <project path="kernel/xiaomi/sm6250" name="kernel_xiaomi_sm6250" remote="finalediting" revision="kazesu" clone-depth="1" />
   <project path="kernel/xiaomi/sm6250/KernelSU" name="KazeSU" remote="finalediting" revision="main" />

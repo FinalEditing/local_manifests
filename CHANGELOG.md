@@ -407,3 +407,23 @@ This canonical branch (`seventeen`) indexes all **179 custom/ported atomic commi
 | 5 | [`840e29a41b`](https://github.com/FinalEditing/ObsidianStudio/commit/840e29a41bbb2900b202d189782406d9fd7e7967) | AbdoElbanaa | perf(root,sysfs,ui): fix persistent su termination bug, batch sysfs I/O 30x faster, prefer hardware BYPASS_VOTER, and add optimistic UI (v1.1.3) |
 | 6 | [`89b5fd9612`](https://github.com/FinalEditing/ObsidianStudio/commit/89b5fd9612f8c48f62de41b2e2d159f0c2888278) | AbdoElbanaa | fix(profiles,cpu): align util_margin to kernel percentage range (100-200%) and respect QTI cpuidle (v1.1.4) |
 | 7 | [`8b6145fdaa`](https://github.com/FinalEditing/ObsidianStudio/commit/8b6145fdaa08429689c180f255122aaa2341d05b) | AbdoElbanaa | feat(display,vibration): split Display & Vibration studios, add AW8624 + system haptics customizations & persistent boot/drift restore (v1.1.5) |
+
+---
+
+## RisingOS-Revived `seventeen` Upstream Sync (`seventeen-sync-20261224`)
+
+Staging branches synced onto `RisingOS-Revived` `seventeen` HEAD (up through 2026-12-19). Incomplete `seventeen-qpr2` branches (2026-12-21 – 2026-12-24) were intentionally excluded.
+
+### Backups Created
+- `backup/dynamic-island-20261224` on `android_frameworks_base`, `android_packages_apps_Personalizations`, `android_packages_apps_VendorSupport`, and `android_packages_apps_Launcher3` (preserving the pre-sync Dynamic Island + Split Secondary Bubble state).
+
+### Key Decisions & Compatibility Notes
+- **Lunaris Bar Migration:** Adopted upstream's new Lunaris Bar across `frameworks/base`, `Personalizations`, and `Launcher3` (replacing legacy Dynamic Island).
+- **GameSpace Rebrand (`com.crdroid.gamespace`):** Synced `packages/apps/GameSpace` to upstream `seventeen` (strict superset including crosshair, music controls, caller HUD, screen record toggle, FPS graph, DT2S disable, Material 3 Expressive Compose UI, Glass/Tinted styles, carousel library, Telecom routing).
+- **LockStyles & ClockMaker:** Preserved upstream's newer `ClockDesignView`/`ClockGlassController`/`ClockStyle`/`WallpaperDepthUtils` + DE storage support, re-applied RisingOS Direct Boot/provider guards/compact notification icon settings, and restored `ACTION_USER_UNLOCKED` refresh in `ClockGlassWallpaper.kt`.
+- **OmniJawsClient:** Skipped legacy `com.android.internal.util.android.OmniJawsClient` AQI commit in `frameworks/base` because upstream removed it in favor of the `packages/services/OmniJaws` Kotlin `OmniJawsClient` library (zero remaining callers).
+- **Quick Tap / Trust / Validators:** Reused upstream `lineage-sdk` `sHardwareKeyActionvalidator` (0–25) and `KEY_QUICK_TAP_ACTION*` + `PhoneWindowManager` handler; retained `AMBIENT_DISPLAY` screen-off support; skipped obsolete Trust onboarding commit.
+- **Settings Battery Telemetry:** Kept live 1s `BatteryHardwareReader` telemetry while also honoring upstream's optional `ro.rising.battery_capacity` override.
+- **FaceUnlock Restoration:** Restored `FaceUnlock` package/permission inclusion in `vendor/lineage/config/common.mk` (removed upstream in `1239c0fa3f`).
+- **BatteryCare & SELinux (`device_xiaomi_miatoll` / `17-sync-20261224`):** Committed local BatteryCare calibration/diagnostics suite + `init.target.rc` + vendor SELinux rules; verified compatible with upstream `system/sepolicy` `1e394d5db9` (exempts `system_app` from `sysfs_batteryinfo` read `neverallow`).
+- **Unchanged / Already Up-to-Date on `seventeen`:** `android_build`, `android_packages_apps_FaceUnlock`, `android_packages_apps_LMOFreeform`, `android_packages_apps_VendorSupport`, `android_packages_apps_Sandbox`, `android_vendor_gms`, `android_vendor_pixel-style`.
