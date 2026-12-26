@@ -3,16 +3,17 @@
   <remote name="finalediting"
           fetch="https://github.com/FinalEditing" />
 
+  <!-- Upstream AOSP manifest bug: android-17.0.0_r2 tag missing for these unused VTS repos -->
+  <remove-project name="platform/test/vts-testcase/nbu" />
+  <remove-project name="platform/test/vts-testcase/performance" />
+
   <!-- ====================================================================== -->
-  <!-- Core ROM & AOSP/LineageOS Overrides (Unified Android 17)                -->
+  <!-- Core ROM & AOSP/LineageOS Overrides (RisingOS 9.1 eiréné / QPR2)       -->
   <!-- ====================================================================== -->
 
   <!-- RW EXT4 Dynamic Partitions -->
-  <remove-project name="LineageOS/android_bootable_deprecated-ota" />
-  <project path="bootable/deprecated-ota" name="android_bootable_deprecated-ota" remote="finalediting" revision="lineage-24.0" />
-
   <remove-project name="android_build" />
-  <project path="build/make" name="android_build" remote="finalediting" revision="seventeen" groups="pdk,sysui-studio">
+  <project path="build/make" name="android_build" remote="finalediting" revision="seventeen-qpr2" groups="pdk,sysui-studio">
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -21,88 +22,82 @@
     <linkfile src="tools" dest="build/tools" />
   </project>
 
-  <remove-project name="system_fs_fs_mgr" />
-  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="finalediting" revision="cnb" groups="pdk" />
+  <remove-project name="bootable_deprecated-ota" />
+  <project path="bootable/deprecated-ota" name="android_bootable_deprecated-ota" remote="finalediting" revision="seventeen-qpr2" groups="pdk-cw,pdk-arsp-ag-sot,pdk-arsp-common" />
 
-  <!-- Framework & SDK -->
+  <remove-project name="system_fs_fs_mgr" />
+  <project path="system/fs/fs_mgr" name="android_system_fs_fs_mgr" remote="finalediting" revision="seventeen-qpr2" groups="pdk" />
+
+  <!-- Framework & SDK (includes Liquid Glass Tab Bars, BatteryCare, FlashNotifications, multi-face fonts, Bypass Charging, Lunaris dual-SIM signal) -->
   <remove-project name="android_frameworks_base-new" />
-  <project path="frameworks/base" name="android_frameworks_base" remote="finalediting" revision="seventeen" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
+  <project path="frameworks/base" name="android_frameworks_base" remote="finalediting" revision="seventeen-qpr2" groups="pdk-cw-fs,pdk-fs,sysui-studio" />
 
   <remove-project name="android_lineage-sdk" />
-  <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen" />
+  <project path="lineage-sdk" name="android_lineage-sdk" remote="finalediting" revision="seventeen-qpr2" />
 
-  <!-- Hardware Interfaces -->
+  <!-- Hardware Interfaces & Audio HAL -->
   <remove-project name="android_hardware_interfaces" />
-  <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="finalediting" revision="seventeen" />
+  <project path="hardware/interfaces" name="android_hardware_interfaces" groups="pdk,sysui-studio" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="LineageOS/android_hardware_lineage_interfaces" />
-  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="lineage-24.0" />
+  <project path="hardware/lineage/interfaces" name="android_hardware_lineage_interfaces" remote="finalediting" revision="seventeen-qpr2" />
 
-  <!-- Packages / Apps -->
+  <remove-project name="LineageOS/android_vendor_qcom_opensource_audio-hal_st-hal" />
+  <project path="vendor/qcom/opensource/audio-hal/st-hal" name="android_vendor_qcom_opensource_audio-hal_st-hal" groups="qcom,lahaina" remote="finalediting" revision="seventeen-qpr2" />
+
+  <!-- Packages / Apps (LineageParts, SystemUIClocks, GameSpace, SettingsGoogle stay on QPR2 upstream) -->
   <remove-project name="LineageOS/android_packages_apps_Dialer" />
-  <project path="packages/apps/Dialer" name="android_packages_apps_Dialer" remote="finalediting" revision="17" groups="pdk-fs" />
+  <project path="packages/apps/Dialer" name="android_packages_apps_Dialer" remote="finalediting" revision="seventeen-qpr2" groups="pdk-fs" />
 
   <remove-project name="android_packages_apps_FaceUnlock" />
-  <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="finalediting" revision="seventeen" />
-
-  <remove-project name="android_packages_apps_GameSpace" />
-  <project path="packages/apps/GameSpace" name="android_packages_apps_GameSpace" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/FaceUnlock" name="android_packages_apps_FaceUnlock" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_packages_apps_LMOFreeform" />
-  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/LMOFreeform" name="android_packages_apps_LMOFreeform" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_packages_apps_Launcher3" />
-  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="finalediting" revision="seventeen" />
-
-  <remove-project name="android_packages_apps_LineageParts" />
-  <project path="packages/apps/LineageParts" name="android_packages_apps_LineageParts" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/Launcher3" name="android_packages_apps_Launcher3" groups="pdk-fs,sysui-studio,pdk-cw-tvc" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_packages_apps_LockStyles" />
-  <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/LockStyles" name="android_packages_apps_LockStyles" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_packages_apps_Personalizations" />
-  <project path="packages/apps/Personalizations" name="android_packages_apps_Personalizations" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/Personalizations" name="android_packages_apps_Personalizations" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_packages_apps_Sandbox" />
-  <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/Sandbox" name="android_packages_apps_Sandbox" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_packages_apps_Settings" />
-  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="finalediting" revision="seventeen" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
-
-  <remove-project name="packages_apps_SystemUIClocks" />
-  <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="finalediting" revision="cnb" />
+  <project path="packages/apps/Settings" name="android_packages_apps_Settings" remote="finalediting" revision="seventeen-qpr2" groups="pdk-fs,pdk-cw-tvc,sysui-studio" />
 
   <remove-project name="android_packages_apps_VendorSupport" />
-  <project path="packages/apps/VendorSupport" name="android_packages_apps_VendorSupport" remote="finalediting" revision="seventeen" />
+  <project path="packages/apps/VendorSupport" name="android_packages_apps_VendorSupport" remote="finalediting" revision="seventeen-qpr2" />
 
   <!-- Vendor Overlays & GMS -->
   <remove-project name="android_vendor_gms" />
-  <project path="vendor/gms" name="android_vendor_gms" remote="finalediting" revision="seventeen" clone-depth="1" />
-
-  <remove-project name="android_vendor_google_apps_SettingsGoogle" />
-  <project path="vendor/google/apps/SettingsGoogle" name="android_vendor_google_apps_SettingsGoogle" remote="finalediting" revision="seventeen" />
+  <project path="vendor/gms" name="android_vendor_gms" remote="finalediting" revision="seventeen-qpr2" clone-depth="1" />
 
   <remove-project name="android_vendor_lineage" />
-  <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen" />
+  <project path="vendor/lineage" name="android_vendor_lineage" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_vendor_pixel-style" />
-  <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="finalediting" revision="seventeen" />
+  <project path="vendor/pixel-style" name="android_vendor_pixel-style" remote="finalediting" revision="seventeen-qpr2" />
 
   <remove-project name="android_vendor_rising" />
-  <project path="vendor/rising" name="android_vendor_rising" remote="finalediting" revision="seventeen" />
+  <project path="vendor/rising" name="android_vendor_rising" remote="finalediting" revision="seventeen-qpr2" />
 
   <!-- ====================================================================== -->
   <!-- Xiaomi Miatoll (SM6250) Device, Vendor, Kernel, KazeSU & Hardware      -->
   <!-- ====================================================================== -->
 
-  <project path="device/xiaomi/miatoll" name="device_xiaomi_miatoll" remote="finalediting" revision="17" />
-  <project path="vendor/xiaomi/miatoll" name="vendor_xiaomi_miatoll" remote="finalediting" revision="17" clone-depth="1" />
+  <project path="device/xiaomi/miatoll" name="device_xiaomi_miatoll" remote="finalediting" revision="seventeen-qpr2" />
+  <project path="vendor/xiaomi/miatoll" name="vendor_xiaomi_miatoll" remote="finalediting" revision="seventeen-qpr2" clone-depth="1" />
   <project path="kernel/xiaomi/sm6250" name="kernel_xiaomi_sm6250" remote="finalediting" revision="kazesu" clone-depth="1" />
-  <project path="kernel/xiaomi/sm6250/KernelSU" name="KazeSU" remote="finalediting" revision="main" />
+  <project path="kernel/xiaomi/sm6250/KernelSU" name="KazeSU" remote="finalediting" revision="fix/hideapps-const-actor-4.14" />
   <project path="kernel/xiaomi/sm6250/KernelSU/external/BuiltZygisk" name="KazeZygisk" remote="finalediting" revision="main" />
 
   <!-- Audio (Dolby Atmos v1.3) & Hardware Support -->
   <project path="vendor/dolby" name="vendor_dolby" remote="finalediting" revision="v1.3" clone-depth="1" />
-  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="finalediting" revision="lineage-24.0" />
+  <project path="hardware/xiaomi" name="android_hardware_xiaomi" remote="finalediting" revision="seventeen-qpr2" />
   <project path="hardware/sony/timekeep" name="android_hardware_sony_timekeep" remote="finalediting" revision="lineage-24.0" />
 </manifest>
